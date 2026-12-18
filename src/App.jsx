@@ -157,7 +157,7 @@ export default function App() {
 
         {result && (
           <Stack spacing={2} sx={{ mt: 4 }}>
-            {result.name && <Typography color="text.secondary">ตารางสอบของคุณ{result.name}</Typography>}
+            {result.name && <Typography color="text.secondary">ตารางสอบของคุณ {result.name}</Typography>}
             {exams.length === 0 ? (
               <Alert severity="info">
                 ไม่พบรายชื่อเข้าสอบของรหัสนี้ ถ้าไม่มีรายชื่อให้ยื่นคำร้องขอเข้าสอบตามประกาศของคณะ
