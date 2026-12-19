@@ -55,7 +55,7 @@ function ExamRow({ exam }) {
       <Stack direction="row" justifyContent="space-between" alignItems="flex-start" spacing={2}>
         <Box>
           <Typography variant="subtitle1" fontWeight={600}>{exam.subject}</Typography>
-          <Typography variant="body2" color="text.secondary">{exam.code} · ตอนที่ {exam.section}</Typography>
+          <Typography variant="body2" color="text.secondary">0{exam.code} · ตอนเรียนที่ {exam.section}</Typography>
         </Box>
         <Chip label={c.label} color={c.color} size="small" variant={past ? 'outlined' : 'filled'} />
       </Stack>
